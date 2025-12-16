@@ -1,0 +1,38 @@
+body {
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    color: white;
+    font-family: "Comic Sans MS", "Comic Sans";
+}
+.scoreBoard{
+    margin: 15px;
+    border: 2px solid rebeccapurple;
+    font-size: 1em;
+}
+
+#gameContainer {
+    width: 400px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(40,1fr);
+    grid-template-rows: repeat(40,1fr);
+    background: #8c6a6a;
+    border: 3px solid salmon;
+}
+
+.pixel{
+    width: 100%;
+    height: 100%;
+    background: #441717;
+    border-radius: .1rem;
+}
+
+.snakeBodyPixel{
+    background: lime !important;
+}
+
+.food{
+    background: red !important;
+}
